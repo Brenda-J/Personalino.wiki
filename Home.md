@@ -2,7 +2,7 @@
 
 One way to improve our programming skills is game development. Here, we are going to build a personal casino arcade including a Blackjack and/or Poker engine that allows us to play against a dealer, who follows conventional house rules. 
 
-[Live Link](https://github.com/Brenda-J/Personalino/wiki)
+[Live Link](https://brenda-j.github.io/Personalino/)
 
 [MVP List](https://github.com/Brenda-J/Personalino/wiki/MVP-List)
 
